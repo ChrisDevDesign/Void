@@ -1,0 +1,21 @@
+# Nunca subir instaladores ou segredos em commits (use GitHub Releases)
+*.exe
+*.AppImage
+*.dmg
+*.deb
+*.rpm
+*.zip
+*.tar.gz
+*.blockmap
+*.yml
+*.yaml
+*.key
+*.pem
+*.pfx
+*.p12
+.env
+.env.*
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
